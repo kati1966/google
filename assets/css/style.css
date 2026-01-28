@@ -1,0 +1,146 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  direction: rtl;
+  /* ✅ مهم: صفحه راست‌چین برای فارسی */
+}
+
+a {
+  text-decoration: none;
+  color: #525252;
+}
+
+/* Header */
+.header {
+  text-align: right;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+}
+
+.top_link {
+  font-size: 14px;
+  color: #525252;
+}
+
+.profile_pic,
+.menu {
+  vertical-align: middle;
+}
+
+.profile_pic {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.menu {
+  width: 24px;
+  height: 24px;
+  margin-right: 12px;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.search img {
+  height: 92px;
+  margin-bottom: 24px;
+}
+
+.search_box {
+  width: 500px;
+  max-width: 90vw;
+  height: 44px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  padding: 0 20px;
+  font-size: 16px;
+  direction: ltr;
+  /* ✅ جعبه جستجو باید LTR باشد */
+  text-align: left;
+  /* ✅ جلوگیری از چپ‌شدن متن داخل جعبه */
+  outline: none;
+}
+
+/* 🔑 بخش کلیدی: مرکز کردن دکمه‌ها */
+.search-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.search_google {
+  padding: 8px 16px;
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #3c4043;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: 'Google Sans', Arial, sans-serif;
+  /* اضافه برای ثبات در فارسی */
+  text-align: center;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #f2f2f2;
+  padding: 12px 24px;
+  border-top: 1px solid #dadce0;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: ltr;
+  /* حفظ جهت فارسی */
+}
+
+.footer-left,
+.footer-right {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-left a,
+.footer-right a {
+  color: #525252;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* ⚠️ نکته کلیدی: جلوگیری از معکوس شدن فاصله در RTL */
+.footer-left {
+  direction: ltr;
+  text-align: left;
+}
+
+.footer-right {
+  direction: ltr;
+  text-align: right;
+}
